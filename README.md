@@ -52,6 +52,14 @@ Four primary control loops are designed using First-Order Plus Dead Time (FOPDT)
 
 * **Closed-Loop Stability:** When all four loops are coupled together, initial startup transients and inter-unit thermal ripples damp out smoothly, settling all process variables onto their exact design setpoints with zero steady-state offset.
 * **Disturbance Rejection:** Under step disturbances in raw-meal feed rate (`+5%`), inlet meal temperature (`-20 °C`), and clinker discharge surges (`+10%`), the cascade PI and feedforward-trim controllers reject thermal deviations while maintaining excess air at `10%` ($\lambda = 1.10$).
+* ### Closed-Loop Disturbance & Regulation Responses
+
+| **Loop L1: Precalciner Temperature (915 °C)** | **Loop L3: Rotary Kiln Temperature (1450 °C)** |
+| :---: | :---: |
+| ![Loop L1 Response](disturbance_response.png) | ![Loop L3 Response](disturbance_response_L3.png) |
+| **Loop L4: Combustion Air & Flue-Gas O₂ (2.05%)** | **Loop L5: Grate Cooler Outlet Temp (60 °C)** |
+| ![Loop L4 Response](disturbance_response_L4.png) | ![Loop L5 Response](disturbance_response_L5.png) |
+
 
 ![Simulation Scope Results](disturbance_response.png)
 
